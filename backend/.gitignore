@@ -1,0 +1,9 @@
+node_modules/
+.env
+uploads/photos/*
+uploads/signatures/*
+uploads/pdfs/*
+!uploads/photos/.gitkeep
+!uploads/signatures/.gitkeep
+*.log
+.DS_Store
